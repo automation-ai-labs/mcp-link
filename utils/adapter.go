@@ -276,25 +276,25 @@ func NewMCPFromCustomParser(baseURL string, extraHeaders map[string]string, pars
 				if mediaType.Schema != nil {
 					for propName, propSchema := range mediaType.Schema.Properties {
 						props[propName] = propSchema
-						props["type"] = propSchema.Type
-						if propSchema.Enum != nil {
-							props["enum"] = propSchema.Enum
-						}
-						if propSchema.Format != "" {
-							props["format"] = propSchema.Format
-						}
-						if propSchema.Default != nil {
-							props["default"] = propSchema.Default
-						}
-						if propSchema.Description != "" {
-							props["description"] = propSchema.Description
-						}
-						if propSchema.Items != nil {
-							props["items"] = propSchema.Items
-						}
-						if propSchema.Properties != nil {
-							props["properties"] = propSchema.Properties
-						}
+						//props["type"] = propSchema.Type
+						//if propSchema.Enum != nil {
+						//	props["enum"] = propSchema.Enum
+						//}
+						//if propSchema.Format != "" {
+						//	props["format"] = propSchema.Format
+						//}
+						//if propSchema.Default != nil {
+						//	props["default"] = propSchema.Default
+						//}
+						//if propSchema.Description != "" {
+						//	props["description"] = propSchema.Description
+						//}
+						//if propSchema.Items != nil {
+						//	props["items"] = propSchema.Items
+						//}
+						//if propSchema.Properties != nil {
+						//	props["properties"] = propSchema.Properties
+						//}
 					}
 				}
 			}
