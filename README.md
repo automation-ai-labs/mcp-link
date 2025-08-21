@@ -2,6 +2,8 @@
 
 [![Join our Discord](https://img.shields.io/discord/1234567890?color=7289da&label=Discord&logo=discord&logoColor=white)](https://discord.gg/qkzfbqdSa9)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/automation-ai-labs/mcp-link)](https://archestra.ai/mcp-catalog/automation-ai-labs__mcp-link)
+
 ## 🧩 Architecture
 
 ![MCP Link](assets/diagrams.png)
