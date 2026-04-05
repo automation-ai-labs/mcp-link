@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mcp-link": {
+      "command": "go",
+      "args": [
+        "run",
+        "main.go",
+        "serve",
+        "--port",
+        "8080",
+        "--host",
+        "0.0.0.0"
+      ]
+    }
+  }
+}

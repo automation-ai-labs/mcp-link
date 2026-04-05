@@ -1,0 +1,24 @@
+{
+  "name": "mcp-link",
+  "version": "0.1.0",
+  "description": "Convert any OpenAPI V3 API to MCP Server from Codex via MCP",
+  "author": {
+    "name": "automation-ai-labs",
+    "url": "https://github.com/automation-ai-labs/mcp-link"
+  },
+  "homepage": "https://github.com/automation-ai-labs/mcp-link",
+  "repository": "https://github.com/automation-ai-labs/mcp-link",
+  "keywords": [
+    "mcp",
+    "codex"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MCP Link",
+    "shortDescription": "Convert any OpenAPI V3 API to MCP Server from Codex via MCP",
+    "longDescription": "Convert Any OpenAPI V3 API to MCP Server.",
+    "category": "Development",
+    "websiteURL": "https://github.com/automation-ai-labs/mcp-link"
+  }
+}
