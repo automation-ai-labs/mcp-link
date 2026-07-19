@@ -39,7 +39,7 @@ Try our hosted version at [mcp-link.vercel.app](https://mcp-link.vercel.app) to 
 ```bash
 # Clone repository
 git clone https://github.com/automation-ai-labs/mcp-link.git
-cd mcp-openapi-to-mcp-adapter
+cd mcp-link
 
 # Install dependencies
 go mod download
@@ -78,6 +78,9 @@ go run main.go serve --port 8080 --host 0.0.0.0
 | ![Stripe](https://img.logo.dev/stripe.com) | Stripe | https://mcp-link.vercel.app/links/stripe | Bearer Token |
 | ![TMDB](https://img.logo.dev/themoviedb.org) | TMDB | https://mcp-link.vercel.app/links/tmdb | Bearer Token |
 | ![YouTube](https://img.logo.dev/youtube.com) | YouTube | https://mcp-link.vercel.app/links/youtube | Bearer Token |
+| ![Xquik](https://xquik.com/icons/mcp/xquik.png) | Xquik | `http://localhost:8080/sse?s=https://xquik.com/openapi.json&u=https://xquik.com&h=%7B%22x-api-key%22%3A%22%3CXQUIK_API_KEY%3E%22%7D` | API Key |
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 ### Usage in AI Agents
 
